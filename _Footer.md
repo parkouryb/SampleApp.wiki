@@ -1,4 +1,4 @@
-[Link to another markdown file](./another_file.md)
+[Link to another markdown file](./Sample Page 1)
 
 # Table of Contents
 1. [Example](#example)
